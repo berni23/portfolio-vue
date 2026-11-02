@@ -1,4 +1,3 @@
-[![Netlify Status](https://api.netlify.com/api/v1/badges/092f157f-deed-4d59-bbab-9ef3f3936877/deploy-status)](https://app.netlify.com/projects/rad-horse-14ec7c/deploys) 
 
 
 

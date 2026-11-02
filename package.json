@@ -5,11 +5,12 @@
   "type": "module",
   "scripts": {
     "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build"
+    "build": "vue-cli-service build",
+    "preview": "yarn build && wrangler dev",
+    "deploy": "yarn build && wrangler deploy"
   },
   "dependencies": {
     "@babel/core": "^7.19.6",
-    "@netlify/blobs": "^8.1.0",
     "@octokit/auth-token": "^3.0.2",
     "@octokit/rest": "^19.0.5",
     "@quasar/extras": "^1.15.5",
@@ -37,6 +38,7 @@
     "sass-loader": "^13.1.0",
     "typescript": "^4.9.3",
     "vue-tsc": "^1.0.11",
-    "webpack": "^5.0.0"
+    "webpack": "^5.0.0",
+    "wrangler": "^4.156.1"
   }
 }
