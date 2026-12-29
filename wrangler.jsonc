@@ -10,5 +10,11 @@
     "not_found_handling": "single-page-application"
   },
 
+  // www is redirected to the apex by a Cloudflare Redirect Rule on the zone.
+  "routes": [
+    { "pattern": "bernatferrer.com", "custom_domain": true },
+    { "pattern": "www.bernatferrer.com", "custom_domain": true }
+  ],
+
   "observability": { "enabled": true }
 }
