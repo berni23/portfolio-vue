@@ -1,6 +1,25 @@
 import Article from "../CustomTypes/Article";
 
 const articles: Article[] = [
+
+  {
+    title: "The Context Stack",
+    description:
+      "The role of context in the future of software architecture",
+    url: "https://medium.com/@bernatferrerm/the-context-stack-bb29bf24d32d",
+    date: "Dec 14, 2026",
+    readingTime: "6 min read",
+    tags: ["AI", "Context Engineering", "Software Architecture"],
+  },
+  {
+    title: "AI Hangover, Who Is Paying the Bill?",
+    description:
+      "The AI party has been great so far, but who is paying for it? A look at OpenAI's revenue projections and record losses, and whether anyone is really asking for a smarter model.",
+    url: "https://medium.com/@bernatferrerm/ai-hangover-who-is-paying-the-bill-1dadfa98f1c2",
+    date: "Sep 25, 2026",
+    readingTime: "7 min read",
+    tags: ["AI", "Economics", "OpenAI"],
+  },
   {
     title: "From Datadog to Grafana: Our Journey",
     description:
@@ -19,6 +38,7 @@ const articles: Article[] = [
     readingTime: "6 min read",
     tags: ["AI", "Career"],
   },
+
 ];
 
 export default articles;

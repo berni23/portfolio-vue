@@ -12,7 +12,14 @@ Personal portfolio website for Bernat Ferrer. Single-page Vue 3 app displaying a
 - **Build:** `yarn run build`
 - **Install deps:** `yarn install`
 
+- **Run as deployed locally:** `yarn preview`
+- **Deploy to Cloudflare:** `yarn deploy`
+
 There are no test or lint scripts configured.
+
+## Hosting
+
+Cloudflare Workers, static assets only (`wrangler.jsonc`, no Worker script): serves `dist/` with SPA fallback for vue-router's history mode. `VUE_APP_GITHUB_TOKEN` is read at build time, so it must be a *build* variable in Workers Builds, not a runtime one. `.yarnrc` sets `ignore-engines` because a transitive vue-cli dep rejects node 22.
 
 ## Architecture
 
